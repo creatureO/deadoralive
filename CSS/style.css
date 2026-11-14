@@ -328,6 +328,7 @@ main{
 /*_____________________v SCROLL WHEEL v______________________*/
 #alive{
   background-image:radial-gradient(white,rgb(138, 177, 255));
+  height: 100vh;
 }
 
 #aliveAtOnePoint{
@@ -371,7 +372,6 @@ main{
   scrollbar-width: auto; /* Options: auto, thin, none */
   scrollbar-color: orange white; /* thumb color | track color */
   border-bottom:solid 1px black;
-
 }
 
 .territory{
@@ -490,8 +490,8 @@ overflow-y: visible;
 /*FIGURE & FIGURE ITEM HOVER TITLES*/
 figure{
     position:relative;
-    height: 40vh;
-    width: 30vw;
+    height: 25vh;
+    width: 20vw;
     margin: 0px;
     overflow:hidden;
     border-top-left-radius: 1rem;
@@ -593,7 +593,7 @@ figcaption {
 
   .viewer-container {
     position: relative;
-    height: 50vh; 
+    height: 25vh; 
     width: 25vw; 
     padding: 0px;
     background-color: rgb(200,200,200);
