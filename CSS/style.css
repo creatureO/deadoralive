@@ -374,12 +374,14 @@ main{
   border-bottom:solid 1px black;
 }
 
-.territory{
-  display:flex;
-  align-items: end;
-  padding: 20px 0px;
-  height:fit-content;
-  overflow-y: clip;
+.svg-target{
+  position:absolute; /* should always remain absolute to move only within this window area */
+  bottom: 0px; /* FIX TO THIS OUTCOME: This helps makes sure my plants are all along the ground*/
+  left: 5em; /* RANDOMIZE THIS OUTCOME: makes the plants generate in random locations along X-axis*/
+  width: 25vw; /* RANDOMIZE THIS OUTCOME: makes the plants generate in random sizes*/
+  max-width: 100%;
+  z-index: 1; /* FIX TO THIS OUTCOME: This helps makes sure my plants are all behind the <figure>*/
+  pointer-events: none; /* FIX TO THIS OUTCOME: This helps makes sure my plants are all along non interfereing*/
 }
 
 /* 2. WebKit Syntax for Safari and Legacy WebKit Engines */ /* The entire scrollbar container */
@@ -421,6 +423,7 @@ main{
 
 .work-row-wrapper {
   position: relative;   /* this is the key line — it anchors the buttons below */
+  overflow-x:clip;
 }
 
 .scroll-btn {
@@ -504,7 +507,7 @@ figure{
 figure:hover{
     border-Radius:2rem;
     transform: scale(1.2);
-    z-index: 300;
+    z-index: 50;
 }
 
 figure img{
