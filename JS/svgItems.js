@@ -1,4 +1,4 @@
-const shortPlantList = ["shortPLant1.svg", "shortPLant2.svg", "shortPLant3.svg", "shortPLant4.svg", "shortPLant5.svg"];
+const shortPlantList = ["shortPlant1.svg", "shortPlant2.svg", "shortPlant3.svg", "shortPlant4.svg", "shortPlant5.svg"];
 
 // Helper function to generate a random decimal between min and max
 function getRandomRange(min, max) {
