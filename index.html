@@ -68,6 +68,13 @@
 
     <button class="scroll-btn scroll-left" onclick="scrollRow(this,-1)">&#10094;</button><!--<BUTTON>--> 
   <div class="workRow" id="alive"> <!--________v Portfolio Horzontal scroll v________-->
+
+<!-- SOUND -->
+<audio id="backgroundAudio" loop><!--Static-->
+  <source src="./WebsiteImages/music/chirp.mp3" type="audio/mpeg">
+  Overlaying Radio Static
+</audio>
+
     <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
       <h2 class="collectionTitle">Subcategory of stuff</h2>    <!-- projectSection Title (youtbe video here)-->
       <div class="projectDivider">
@@ -485,6 +492,23 @@
         {"type":"image","src":"./WebsiteImages/alive/photos/man10.webp"},
         {"type":"image","src":"./WebsiteImages/alive/photos/man11.webp"},
         {"type":"image","src":"./WebsiteImages/alive/photos/man12.webp"}]'
+        data-caption="<strong>TITLE</strong><br>GIGGITY GIGGITY GIGGITY"
+        onclick="openLightbox(this)">
+        <figcaption>
+          <span class="item-title">BabaBuui</span>
+        </figcaption>           
+        </figure>
+        <p class="description">This is a thing like</p>
+    </div>
+  </section>  
+
+  <section> <!--Project Titles of featured-item-section" 1-x (go as far as needed)-->
+    <h2 class="collectionTitle">Subcategory of stuff 2</h2>    <!-- projectSection Title (youtbe video here)-->
+    <div class="projectDivider">
+        <figure class="portfolio-item-video">
+        <img src="./WebsiteImages/alive/motionItems/manSing.webp" 
+        alt="person"
+        data-images='[{"type":"image","src":"./WebsiteImages/alive/motionItems/manSing.webp"}]'
         data-caption="<strong>TITLE</strong><br>GIGGITY GIGGITY GIGGITY"
         onclick="openLightbox(this)">
         <figcaption>
@@ -1001,7 +1025,8 @@
                   <figure class="portfolio-item-video">
                   <img src="./WebsiteImages/aliveInASense/photos/pinBall.webp" 
                   alt="plushie"
-                  data-images='[{"type":"image","src":"./WebsiteImages/aliveInASense/photos/pinBall1.webp"},
+                  data-images='[{"type":"image","src":"./WebsiteImages/aliveInASense/photos/pinBall.webp"},
+                  {"type":"image","src":"./WebsiteImages/aliveInASense/photos/pinBall1.webp"},
                   {"type":"image","src":"./WebsiteImages/aliveInASense/photos/pinBall2.webp"},
                   {"type":"image","src":"./WebsiteImages/aliveInASense/photos/pinBall3.webp"},
                   {"type":"image","src":"./WebsiteImages/aliveInASense/photos/pinBall4.webp"},
@@ -1127,7 +1152,8 @@
                   <figure class="portfolio-item-video">
                   <img src="./WebsiteImages/neverAlive/photos/computer.webp" 
                   alt="furniture"
-                  data-images='[{"type":"image","src":"./WebsiteImages/neverAlive/photos/computer1.webp"},
+                  data-images='[{"type":"image","src":"./WebsiteImages/neverAlive/photos/computer.webp"},
+                  {"type":"image","src":"./WebsiteImages/neverAlive/photos/computer1.webp"},
                   {"type":"image","src":"./WebsiteImages/neverAlive/photos/computer2.webp"},
                   {"type":"image","src":"./WebsiteImages/neverAlive/photos/computer3.webp"},
                   {"type":"image","src":"./WebsiteImages/neverAlive/photos/computer4.webp"},

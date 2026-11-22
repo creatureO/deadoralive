@@ -23,6 +23,10 @@ function addRandomItem(container, list, className, minWidth, maxWidth, scale) {
 
     if (list === treeList) {
       img.style.zIndex = 0;
+      if(list === treeList && window.innerWidth < 900){
+        img.style.width = `${getRandomRange(100, 165)}vw`;
+        console.log('yolo');
+      }
     }
 
   container.appendChild(img);

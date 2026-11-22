@@ -380,9 +380,13 @@ main{
   bottom: 0px; /* FIX TO THIS OUTCOME: This helps makes sure my plants are all along the ground*/
   left: 5em; /* RANDOMIZE THIS OUTCOME: makes the plants generate in random locations along X-axis*/
   width: 25vw; /* RANDOMIZE THIS OUTCOME: makes the plants generate in random sizes*/
-  max-width: 100%;
   z-index: 2; /* FIX TO THIS OUTCOME: This helps makes sure my plants are all behind the <figure>*/
   pointer-events: none; /* FIX TO THIS OUTCOME: This helps makes sure my plants are all along non interfereing*/
+}
+
+#backgroundAudio{
+  display: fixed;
+  left: 10000px
 }
 
 /* 2. WebKit Syntax for Safari and Legacy WebKit Engines */ /* The entire scrollbar container */
@@ -851,7 +855,7 @@ figure:hover{
     }
 }
 
-@media (max-width: 750px){
+@media (max-width: 500px){
   #cloud{
     z-index: 2;
   }

@@ -125,7 +125,39 @@ document.addEventListener('mousemove', (e) => {
   cursor.style.top = `${e.clientY}px`;
 });
 
+//audio components
+document.addEventListener('click', function() {
+  var audio = document.getElementById('backgroundAudio');
+  audio.volume = 1;
+  audio.play();
+}, { once: true });
 
+// TRIGGER BOX FUNCTION
+// Define what happens when the bottom box is triggered vv
+/*
+const marker = document.getElementById('alive');
+const observerCallback = (entries, observer) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      var audio = document.getElementById('backgroundAudio');
+      audio.volume = 1;
+      audio.play();
+      console.log('audio reached top');
+
+    } else{
+      var audio = document.getElementById('');
+      audio.volume = 0;
+      audio.play();
+      console.log('audio left top!');
+    }
+  });
+};
+
+// 3. Create and start the observer
+const observer = new IntersectionObserver(observerCallback, {
+  root: null,       // Uses the browser viewport
+  threshold: 0.25    // Triggers only when the marker is 100% visible
+});*/
 
 
 
