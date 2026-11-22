@@ -372,6 +372,7 @@ main{
   scrollbar-width: auto; /* Options: auto, thin, none */
   scrollbar-color: orange white; /* thumb color | track color */
   border-bottom:solid 1px black;
+  z-index: 2;
 }
 
 .svg-target{
@@ -380,7 +381,7 @@ main{
   left: 5em; /* RANDOMIZE THIS OUTCOME: makes the plants generate in random locations along X-axis*/
   width: 25vw; /* RANDOMIZE THIS OUTCOME: makes the plants generate in random sizes*/
   max-width: 100%;
-  z-index: 1; /* FIX TO THIS OUTCOME: This helps makes sure my plants are all behind the <figure>*/
+  z-index: 2; /* FIX TO THIS OUTCOME: This helps makes sure my plants are all behind the <figure>*/
   pointer-events: none; /* FIX TO THIS OUTCOME: This helps makes sure my plants are all along non interfereing*/
 }
 
@@ -479,6 +480,7 @@ display:none;
 section{
     overflow: visible;
     padding:1vw;
+    z-index: 2;
 }
 
 .projectDivider{
@@ -507,7 +509,6 @@ figure{
 figure:hover{
     border-Radius:2rem;
     transform: scale(1.2);
-    z-index: 50;
 }
 
 figure img{
@@ -518,6 +519,15 @@ figure img{
     display: block;
     background: rgba(0,0,0,0.5);
     transition: filter 0.5s ease;
+}
+
+#cloud{
+  position:absolute; 
+  width:100vw; 
+  height:20vh; 
+  z-index: 0; 
+  pointer-events: none; 
+  transform:translateY(-8vh);
 }
 
 #alive figure img:hover{
@@ -839,4 +849,10 @@ figure:hover{
         word-spacing: 0px;
         font-size: 1em;
     }
+}
+
+@media (max-width: 750px){
+  #cloud{
+    z-index: 2;
+  }
 }
